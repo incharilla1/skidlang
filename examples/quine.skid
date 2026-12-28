@@ -1,0 +1,5 @@
+import skid;
+
+skid() {
+    leak(source());
+}

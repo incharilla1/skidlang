@@ -1,0 +1,16 @@
+[package]
+name = "skidlang"
+version = "0.0.1"
+edition = "2024"
+rust-version = "1.88"
+description = "A programming language about skidding code"
+license = "MIT"
+
+[profile.release]
+codegen-units = 1
+lto = true
+panic = "abort"
+
+[[bin]]
+name = "skid"
+path = "src/main.rs"

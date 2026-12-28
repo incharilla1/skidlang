@@ -1,0 +1,13 @@
+import skid;
+
+skid() {
+    original x = 5;
+    skidable y = 10;
+    pasted z = y;
+    leak(z);
+    leak(credits(z));
+    leak(ispasted(z));
+    z = z + 1;
+    leak(ispasted(z));
+    pasted w = x;
+}
